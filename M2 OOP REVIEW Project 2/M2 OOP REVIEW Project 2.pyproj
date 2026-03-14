@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>6056a9de-534f-4a33-8229-ad76fc2d0d19</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>main.py</StartupFile>
+    <StartupFile>shapes_main.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -21,8 +21,14 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="circle.py">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="M2_OOP_REVIEW_Project_2.py" />
     <Compile Include="main.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="basic_shape.py">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="police_officer.py">
@@ -35,6 +41,15 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="parked_car.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="rectangle.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="shapes_main.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="square.py">
       <SubType>Code</SubType>
     </Compile>
   </ItemGroup>
